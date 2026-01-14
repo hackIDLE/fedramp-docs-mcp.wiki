@@ -71,6 +71,28 @@ Edit `~/.lmstudio/mcp.json`:
 }
 ```
 
+## Kiro
+
+[Kiro](https://kiro.dev/) is AWS's spec-driven IDE with native MCP support.
+
+Edit `~/.kiro/settings/mcp.json` (global) or `.kiro/settings/mcp.json` (project):
+
+```json
+{
+  "mcpServers": {
+    "fedramp-docs": {
+      "command": "npx",
+      "args": ["-y", "fedramp-docs-mcp"],
+      "env": {
+        "FEDRAMP_DOCS_AUTO_UPDATE": "true"
+      }
+    }
+  }
+}
+```
+
+Save the file - Kiro automatically loads MCP servers on config change.
+
 ## Docker-Based Setup
 
 For any client:
